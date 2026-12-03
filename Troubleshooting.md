@@ -24,7 +24,11 @@ Clicking **Allow** in the banner asks for administrator approval. Approve it. If
 
 ## Windows says it protected your PC
 
-This is the SmartScreen warning. The app is not code-signed yet. Click **More info** and then **Run anyway**.
+This is the SmartScreen warning. The installer is not code-signed, so Windows does not know its publisher. It does not mean the app was found to be harmful. Click **More info** and then **Run anyway**. The warning comes back for every new version.
+
+## Android says the app may be harmful
+
+This is the Play Protect warning. It appears for every app that does not come from Google Play, including updates that Ekosistem installs itself. Tap **Install anyway**.
 
 ## "Builder error" when sending
 

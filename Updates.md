@@ -12,6 +12,7 @@ Both apps check for a new version once a day and show a notice when one is avail
 
 - Open **⋮ → Check for updates**. If a new version exists, tap **Update**. The app downloads the new APK and Android asks you to install it.
 - The first time, Android asks you to allow **Install from unknown apps** for Ekosistem. The app opens that setting for you. Turn it on, go back and tap **Update** again.
+- Android may then warn that the app may be harmful. This is the Play Protect warning for apps that do not come from Google Play. Tap **Install anyway**.
 - The daily check is on by default. Turn it off with **⋮ → Check automatically**.
 - An update keeps your pairings and settings. Each new version is signed with the same key, so it installs over the current one.
 
